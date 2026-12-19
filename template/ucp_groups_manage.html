@@ -8,7 +8,7 @@
 
 	<div class="alert alert-info">
 		<strong>{L_USERGROUPS}<!-- IF GROUP_NAME --> :: <span<!-- IF GROUP_COLOUR --> style="color: #{GROUP_COLOUR};"<!-- ENDIF -->>{GROUP_NAME}</span><!-- ENDIF --></strong><br>
-		{L_GROUPS_EXPLAIN}
+		{L_GROUPS_MANAGE_EXPLAIN}
 	</div>
 
 	<!-- IF S_EDIT -->
@@ -338,6 +338,12 @@
 	<!-- ELSE -->
 		<div class="alert alert-info">
 			{L_NO_LEADERS}
+		</div>
+	<!-- ENDIF -->
+
+	<!-- IF S_LEADER_GROUPS_RESTRICTED -->
+		<div class="alert alert-warning">
+			{L_GROUP_LEADER_RESTRICTED}
 		</div>
 	<!-- ENDIF -->
 
