@@ -38,6 +38,7 @@
 							<!-- IF forumrow.S_IS_LINK and forumrow.FORUM_DESC -->
 								{forumrow.FORUM_DESC}
 							<!-- ENDIF -->
+								{% EVENT forumlist_body_forum_desc_after %}
 						<!-- IF forumrow.LAST_POST_TIME_RFC3339 -->
 							<!-- IF forumrow.S_DISPLAY_SUBJECT -->
 								<!-- EVENT forumlist_body_last_post_title_prepend -->
