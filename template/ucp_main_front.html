@@ -16,7 +16,8 @@
 			<div class="row m-1 mt-0 p-1 align-items-center bg1">
 				<div class="col-lg-8 col-md-7 col-12 folder hidden-folder">
 					<!-- IF topicrow.S_UNREAD_TOPIC --><a href="{topicrow.U_NEWEST_POST}" class="row-item-link"></a><!-- ENDIF -->
-			
+
+					<!-- EVENT topiclist_row_prepend -->
 					<!-- IF topicrow.S_UNREAD --><a href="{topicrow.U_NEWEST_POST}" class="badge bg-info" title="{L_VIEW_NEWEST_POST}"><i class="fa fa-file icon_topic_newest" aria-hidden="true"></i></a><!-- ENDIF -->
 					<!-- IF topicrow.TOPIC_ICON_IMG and topicrow.S_TOPIC_ICONS --><img src="{T_ICONS_PATH}{topicrow.TOPIC_ICON_IMG}" class="topic-icon align-baseline" alt="{L_IMAGE}" /> <!-- ENDIF --><a class="topic-title" href="{topicrow.U_VIEW_TOPIC}">{topicrow.TOPIC_TITLE}</a><br>
 			
@@ -40,12 +41,14 @@
 						<!-- IF topicrow.ATTACH_ICON_IMG --><i class="fa fa-paperclip" title="{L_TOTAL_ATTACHMENTS}" aria-hidden="true"></i><span class="visually-hidden">{L_TOTAL_ATTACHMENTS}</span><!-- ENDIF -->
 						{L_LAST_POST} {L_POST_BY_AUTHOR} {topicrow.LAST_POST_AUTHOR_FULL} &laquo; <a href="{topicrow.U_LAST_POST}" title="{L_GOTO_LAST_POST}">{topicrow.LAST_POST_TIME}</a>
 					</div>
+					<!-- EVENT topiclist_row_append -->
 				</div>
 			
 				<div class="col-lg-4 col-md-5 d-none d-md-block">
 					{L_POST_BY_AUTHOR} {topicrow.LAST_POST_AUTHOR_FULL}
 					<a class="float-end" href="{topicrow.U_LAST_POST}" title="{L_GOTO_LAST_POST}"><i class="fa fa-arrow-{S_CONTENT_FLOW_END} fs-2" aria-hidden="true"></i><span class="visually-hidden">{L_VIEW_LATEST_POST}</span></a> <br>{topicrow.LAST_POST_TIME}
 				</div>
+				<!-- EVENT topiclist_row_append -->
 			</div>
 		</div>
 		<!-- END topicrow -->
