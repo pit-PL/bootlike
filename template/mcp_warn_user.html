@@ -29,6 +29,9 @@
 							<dt class="col-lg-4 col-md-5 col-12"><!-- IF RANK_TITLE -->&nbsp;<!-- ELSE -->{L_RANK}{L_COLON}<!-- ENDIF --></dt>
 							<dd class="col-lg-8 col-md-7 col-12">{RANK_IMG}</dd>
 						<!-- ENDIF -->
+
+							{% EVENT mcp_warn_user_rank_after %}
+
 							<dt class="col-lg-4 col-md-5 col-12">{L_JOINED}{L_COLON}</dt>
 							<dd class="col-lg-8 col-md-7 col-12">{JOINED}</dd>
 							<dt class="col-lg-4 col-md-5 col-12">{L_TOTAL_POSTS}{L_COLON}</dt>
